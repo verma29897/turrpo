@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "TURRPO OS kernel"
+abstract: "An experimental, capability-secure operating-system kernel written in freestanding C11 for x86_64 and AArch64."
+authors:
+  - family-names: "Verma"
+    given-names: "Krishna Kumar"
+    email: "krishnakrverma97@gmail.com"
+license: MIT
+repository-code: "https://github.com/verma29897/turrpo"
+url: "https://github.com/verma29897/turrpo"
+date-released: 2026-12-08
